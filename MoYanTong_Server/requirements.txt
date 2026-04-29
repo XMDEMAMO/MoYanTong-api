@@ -2,4 +2,3 @@ fastapi
 pydantic
 openai
 uvicorn
-os
