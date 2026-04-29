@@ -2,6 +2,7 @@
 from openai import OpenAI
 import json
 import re
+import os
 
 # 1. 基础配置
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY")
